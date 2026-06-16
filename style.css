@@ -1,0 +1,49 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.profile,
+.post-section{
+    background:white;
+    padding:20px;
+    margin:20px auto;
+    width:60%;
+    border-radius:10px;
+}
+
+textarea{
+    width:80%;
+    height:80px;
+}
+
+.post{
+    background:white;
+    width:60%;
+    margin:20px auto;
+    padding:15px;
+    border-radius:10px;
+}
+
+button{
+    padding:10px;
+    margin:5px;
+}
+h1{
+    background:#1877f2;
+    color:white;
+    padding:15px;
+}
+
+button{
+    background:#1877f2;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
